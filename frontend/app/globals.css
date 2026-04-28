@@ -1,0 +1,30 @@
+:root {
+  --bg: #0a0a0b;
+  --fg: #f2f2f0;
+  --muted: #6b6b6b;
+  --accent: #00ffb7;
+  --alert: #ff3b3b;
+  --panel: #121214;
+  --border: #2a2a2e;
+  --font: "IBM Plex Mono", "Consolas", "Monaco", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.45;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+}
